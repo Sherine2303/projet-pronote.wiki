@@ -37,7 +37,7 @@
 1. Dans la barre de recherche, entrer "Atrium"
 
 [
-    ![image de l'accueil de google](googel.png)
+    ![image de l'accueil de google](https://github.com/user-attachments/assets/475e59f9-e3c8-48c6-9561-eedb7ff93ad3)
 ]
 
 2. Cliquer sur le premier lien 
