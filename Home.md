@@ -7,7 +7,7 @@
 2. Appuyer sur le bouton "power"
 
 [
-    ![image du bouton power](bouton%20allumer.jfif)
+    ![image du bouton power](https://github.com/user-attachments/assets/a9e2c91e-7b0a-4de2-b494-ecc52eec62b7)
 ]
 
 3. Vérifier bien que que le cable RJ45 est braché
