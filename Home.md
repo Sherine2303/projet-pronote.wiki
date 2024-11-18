@@ -13,7 +13,7 @@
 3. Vérifier bien que que le cable RJ45 est braché
 
 [
-    ![image du cable RJ45](rj45.jfif)
+    ![image du cable RJ45]((https://github.com/user-attachments/assets/4c51d4d6-1417-4f0f-aa0d-1be24f7742b0)
 ]
 
 ## Etape 2: Se connecter à l'odinateur 
@@ -25,10 +25,10 @@
 1. Appuyer sur la touche du clavier "windows"
 
 [
-    ![image de la touche windows](clavier.jfif)
+    ![image de la touche windows](https://github.com/user-attachments/assets/5bf5167b-f1b4-4383-b268-7591b14931d0)
 ]
 
-2. Taper au clavier "Google chrome"
+2. Taper au clavier "Google chrome
 
 3. Appuyer sur la touche "Entrer" 
 
