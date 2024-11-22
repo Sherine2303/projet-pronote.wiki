@@ -37,7 +37,7 @@
 1. Dans la barre de recherche, entrer "Atrium"
 
 [
-    ![image de l'accueil de google](...)
+    ![image de l'accueil de google](https://github.com/user-attachments/assets/f3eaf16f-a5aa-4e69-932a-c2dca8b006f4)
 ]
 
 2. Cliquer sur le premier lien 
@@ -61,6 +61,8 @@
 4. Cliquer sur la flèche grise 
 
 [
-    ![image de la flèche grise](flèche.png)
+    ![image de la flèche grise](https://github.com/user-attachments/assets/1eff251b-63f6-4488-88ad-3fc61c5e2323)
 ]
+
+
 
