@@ -55,7 +55,7 @@
 3. cliquer sur l'ongle "pronote"
 
 [
-    ![image de l'écrans ou il fait cliqué sur pronote](pronote.png)
+    ![image de l'écrans ou il fait cliqué sur pronote](https://github.com/user-attachments/assets/caa48b67-7422-4812-9c29-f44906423ff5)
 ]
 
 4. Cliquer sur la flèche grise 
