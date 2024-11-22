@@ -13,7 +13,7 @@
 3. Vérifier bien que que le cable RJ45 est braché
 
 [
-    ![image du cable RJ45]((https://github.com/user-attachments/assets/4c51d4d6-1417-4f0f-aa0d-1be24f7742b0)
+    ![image du cable RJ45](https://github.com/user-attachments/assets/70618589-640b-4340-a247-09155549d181)
 ]
 
 ## Etape 2: Se connecter à l'odinateur 
