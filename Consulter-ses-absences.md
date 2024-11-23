@@ -66,7 +66,7 @@
 2. Cliquer sur l'icône "carnet"
 
 [
-    ![image vie scolaire](https://github.com/user-attachments/assets/7f9b5309-5a07-446a-863a-871f8a413750)
+    ![image vie scolaire](https://github.com/user-attachments/assets/8d185a3a-feb1-4070-a4a0-79569dba8e08)
 ]
 
 
