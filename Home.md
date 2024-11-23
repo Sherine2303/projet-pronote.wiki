@@ -28,7 +28,7 @@
     ![image de la touche windows](https://github.com/user-attachments/assets/5bf5167b-f1b4-4383-b268-7591b14931d0)
 ]
 
-2. Taper au clavier "Google chrome
+2. Taper au clavier "Google chrome"
 
 3. Appuyer sur la touche "Entrer" 
 
