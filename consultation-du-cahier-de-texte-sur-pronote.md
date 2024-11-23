@@ -58,7 +58,9 @@
     ![image de l'écrans ou il fait cliqué sur pronote](https://github.com/user-attachments/assets/caa48b67-7422-4812-9c29-f44906423ff5)
 ]
 
-4. Cliquer sur l'icône "cahier de texte"
+## Etape 6: Accèder a aux devoirs  
+
+1. Cliquer sur l'icône "cahier de texte"
 
 [
     ![image de l'icône cahier de texte](https://github.com/user-attachments/files/17882092/cahier.de.texte.pdf)
