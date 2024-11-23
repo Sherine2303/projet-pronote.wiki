@@ -58,7 +58,9 @@
     ![image de l'écrans ou il fait cliqué sur pronote](https://github.com/user-attachments/assets/caa48b67-7422-4812-9c29-f44906423ff5)
 ]
 
-4. Cliquer sur la flèche grise 
+## Etape 5: Accéder a l'emploie du temps  
+
+1. Cliquer sur la flèche grise 
 
 [
     ![image de la flèche grise](https://github.com/user-attachments/assets/1eff251b-63f6-4488-88ad-3fc61c5e2323)
